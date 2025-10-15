@@ -23,7 +23,7 @@ UPDATE `ai_model_config` SET
 4. 服务默认运行在 http://127.0.0.1:11996
 5. 如需其他音色，可到项目assets文件夹下注册
 6. 支持多种音频格式：pcm、wav、mp3等
-如需了解更多配置，请参考：https://github.com/Ksuriuri/index-tts-vllm/blob/master/README.md
+如需了解更多配置，请参考：https://github.com/Ksuriuri/index-tts-vllm/blob/master/README_zh.md
 ' WHERE `id` = 'TTS_IndexStreamTTS';
 
 -- 添加Index-TTS-vLLM流式TTS音色
